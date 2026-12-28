@@ -1,0 +1,17 @@
+REVUELTA — v20 / dirección de arte, premios y SEO
+
+Abre index.html para previsualizar. Para una prueba real, utiliza un servidor HTTP.
+
+TIPOGRAFÍAS: antes de publicar, copia tus cuatro archivos originales en assets/fonts (ver LEEME de esa carpeta). No se adjuntan los archivos de fuentes en el ZIP. Los estilos están preparados para los nombres exactos.
+
+ANALYTICS: config.js tiene el identificador vacío, por lo que Google Analytics no se carga. Cuando se cree la propiedad GA4, comprobar la política de cookies y activar el ID G-...; probar opt-in, opt-out y eventos en DebugView. No usar Google Signals ni personalización de anuncios.
+
+PRIVACIDAD: textos de borrador, validar proveedor de alojamiento, acuerdos de Google, bases, plazos de conservación, transferencias y cookies reales antes de publicar. Si Analytics se activa, actualizar política con cookies y retención efectivas.
+
+SEO: index, bio y diez casos tienen metadatos. Los datos estructurados reflejan el contenido visible. La página reconocimientos.html documenta la presencia entre las dos únicas agencias independientes en el Top 20 MKD de 2021–2024. No afirma que sea un ranking vigente. Los premios de trayectoria previa no se atribuyen a la agencia.
+
+No publicar sin verificar permisos de material, hosting, dominio, HTTPS y reproducciones de YouTube.
+
+IDENTIDAD: logo color original en assets/revuelta-logo-color.svg. Tipografías originales suministradas por REVUELTA y copiadas a assets/fonts.
+
+PREMIOS: página simplificada, sin enlaces a palmarés externos; mantiene solo fuentes editoriales independientes y enlaza internamente a los casos.
