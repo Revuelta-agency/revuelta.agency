@@ -1,4 +1,4 @@
-REVUELTA — v20 / dirección de arte, premios y SEO
+REVUELTA — v21 / dirección de arte, premios y SEO
 
 Abre index.html para previsualizar. Para una prueba real, utiliza un servidor HTTP.
 
