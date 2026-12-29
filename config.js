@@ -1,2 +1,2 @@
-/* Activar únicamente con propiedad GA4 y política revisada. */
-window.REVUELTA_CONFIG = { analyticsId: '' };
+/* Google Analytics 4 con consentimiento previo. */
+window.REVUELTA_CONFIG = { analyticsId: 'G-2F0F7JQ6LB' };
